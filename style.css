@@ -1,0 +1,113 @@
+*{
+    padding:0;
+    font-family:Georgia, 'Times New Roman', Times, serif ;
+    box-sizing:border-box;
+    margin:0;
+}
+
+
+body{
+    display: flex;
+    justify-content :center;
+    align-items: center;
+    text-align: center;
+    background-image: url(https://cdn.futura-sciences.com/buildsv6/images/largeoriginal/6/8/0/680e0a5661_50013399_foret-jlg-03.jpg);
+}
+
+
+.container{
+    padding:400px;
+    display:flex;
+    justify-content: space-between;
+    
+}
+
+/* look in the web page when i make display:none then when i tap on the button
+throuhg javascript the display takes flex . in this event you will notice something that 
+the buttion is in a place and after i tap on it it's in another place 
+which makes me wonder how even the button have changed its position in the layout
+the main reason actually return the display:none; first i have assume it makes the the element invisible but
+in reality it actually make it disappear not just becoming invisible but also get removed from the layout
+and as a result of this the others elements will adapt in the layout as response for this disappearance
+the solution: if you want just to make the element to become just hidden in order to not break the visual elements
+and makes unnecessacy changes in the positioning of other elements
+use  visibility:hidden;  */
+.alert{
+    display:flex;
+    visibility: hidden;
+    margin-left:200px;
+    position:relative;
+    right:200px;
+    top: 40px;
+    background-color: white;
+    align-items:center;
+    border-radius: 8px;
+    padding:25px;
+    font-size: 1.3rem;
+    box-shadow: 0 0 1px;
+    animation-name:animatemodal;
+    animation-duration: .4s;
+}
+
+
+.btn{
+    position:relative;
+    top:250px;
+    right:400px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:blue;
+    font-size: 1.3rem;
+    font-weight:bold;
+    font-style: oblique;
+    background-color: rgb(195, 194, 194);
+    width: 250px;
+    height: 40px;
+    border : solid 1;
+    border-radius: 20px;
+    border-color: black;
+    box-shadow: 0 0 3px black;
+    transition: .5s;
+
+
+}
+
+.btn:active{
+    background-color: aquamarine;
+    color:white;
+}
+
+
+
+.text{
+    position:reltive;
+    right:5px;
+
+}
+.x{
+    width: 40px;
+    height: 40px;
+    border: solid 0;
+    font-size:2.9rem;
+    background-color: aliceblue;
+    position: relative;
+    left: 10px;
+    cursor:pointer;
+    
+}
+.x:active{
+    color:red;
+}
+
+@keyframes animatemodal {
+    from {
+        top:-px;
+        opacity: 0;
+    }
+    to {
+        top: 50%;
+        opacity: 1;
+    }
+    
+    
+}
+/* we have a problem with css animation : it requires time to learn it */
